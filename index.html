@@ -1,0 +1,765 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Organic Chemistry Notes - Alcohols, Phenols, and Ethers</title>
+  <link href="./output.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Montserrat:wght@600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Roboto', sans-waterfall;
+      background-color: #f8fafc;
+    }
+    .section {
+      max-width: 800px;
+      margin: 2rem auto;
+      padding: 2rem;
+      background-color: white;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-radius: 8px;
+      position: relative;
+    }
+    .watermark {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%) rotate(-45deg);
+      font-size: 2rem;
+      color: rgba(0, 0, 0, 0.1);
+      pointer-events: none;
+      font-family: 'Montserrat', sans-serif;
+    }
+    h1, h2, h3 {
+      color: #1e40af;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .highlight {
+      background-color: #e0f7fa;
+      padding: 1rem;
+      border-left: 4px solid #1e40af;
+      margin: 1rem 0;
+      border-radius: 4px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+    th, td {
+      border: 1px solid #e2e8f0;
+      padding: 0.75rem;
+      text-align: left;
+    }
+    th {
+      background-color: #f1f5f9;
+    }
+    .reaction {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 1rem 0;
+    }
+    .reaction svg {
+      margin: 0 0.5rem;
+    }
+    .mechanism-step {
+      margin-left: 1.5rem;
+    }
+    @media (max-width: 600px) {
+      .section {
+        margin: 1rem;
+        padding: 1rem;
+      }
+      .watermark {
+        font-size: 1.5rem;
+      }
+      h1 {
+        font-size: 1.5rem;
+      }
+      h2 {
+        font-size: 1.25rem;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen">
+  <div class="section">
+    <div class="watermark">Ritesh_Das_Notes</div>
+    <h1 class="text-3xl font-bold mb-6">Chapter 11: Alcohols, Phenols, and Ethers</h1>
+
+    <h2 class="text-2xl font-semibold mb-4">11.1 Introduction</h2>
+    <div class="highlight">
+      <p><strong>Definition:</strong> Alcohols are organic compounds whose molecules contain a hydroxyl group (-OH) attached to a saturated carbon atom.</p>
+    </div>
+    <p>Alcohols are classified based on the hybridization state of the carbon atom to which the hydroxyl group is attached.</p>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Phenols:</strong> Contain a hydroxyl group directly attached to the carbon atom of a benzene ring.</li>
+      <li><strong>Aromatic Alcohols:</strong> Hydroxyl group is present in the side chain of an aromatic ring.</li>
+      <li><strong>Ethers:</strong> Compounds containing an oxygen atom bonded to two alkyl groups, two aryl groups, or one alkyl and one aryl group. Ethers are considered organic oxides and anhydrides of alcohols.</li>
+    </ul>
+    <div class="highlight">
+      <p><strong>Epoxides:</strong> Cyclic ethers where the ethereal oxygen is part of a three-membered ring, e.g., ethylene oxide (1,2-epoxyethane).</p>
+      <p class="reaction">
+        <span>H₂C–CH₂</span>
+        <svg width="20" height="20" viewBox="0 0 20 20">
+          <circle cx="10" cy="10" r="8" stroke="black" fill="none" />
+          <text x="10" y="15" font-size="12" text-anchor="middle">O</text>
+        </svg>
+        <span>(Ethylene oxide)</span>
+      </p>
+    </div>
+    <h3 class="text-xl font-semibold mb-2">Can You Recall?</h3>
+    <ol class="list-decimal pl-6 mb-4">
+      <li><strong>Question:</strong> What is the name and formula of the 2nd member of the homologous series of alcohols?<br><strong>Answer:</strong> Ethanol, CH₃CH₂OH</li>
+      <li><strong>Question:</strong> What is the structural formula of the functional group of ether?<br><strong>Answer:</strong> R–O–R'</li>
+      <li><strong>Question:</strong> What is the name of the compound having -OH group bonded to a benzene ring?<br><strong>Answer:</strong> Phenol</li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="watermark">Ritesh_Das_Notes</div>
+    <h2 class="text-2xl font-semibold mb-4">11.2 Classification</h2>
+    <h3 class="text-xl font-semibold mb-2">11.2.1 Mono, Di, Tri, and Polyhydric Compounds</h3>
+    <p>Alcohols and phenols are classified based on the number of hydroxyl groups:</p>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Monohydric:</strong> One -OH group, e.g., CH₃CH₂OH (ethanol), C₆H₅OH (phenol).</li>
+      <li><strong>Dihydric:</strong> Two -OH groups, e.g., HO–CH₂–CH₂–OH (ethane-1,2-diol).</li>
+      <li><strong>Trihydric:</strong> Three -OH groups, e.g., HO–CH₂–CH(OH)–CH₂OH (propane-1,2,3-triol).</li>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">11.2.2 Classification of Alcohols</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>sp³C–OH Bond:</strong> -OH group attached to an sp³ hybridized carbon atom.</li>
+      <ul class="list-circle pl-6">
+        <li><strong>Primary (1°):</strong> -OH attached to a primary carbon, e.g., R–CH₂–OH.</li>
+        <li><strong>Secondary (2°):</strong> -OH attached to a secondary carbon, e.g., R₂CH–OH.</li>
+        <li><strong>Tertiary (3°):</strong> -OH attached to a tertiary carbon, e.g., R₃C–OH.</li>
+      </ul>
+      <li><strong>sp²C–OH Bond:</strong> -OH group attached to an sp² hybridized carbon (vinylic alcohols), e.g., CH₂=CH–OH (vinyl alcohol).</li>
+      <li><strong>Allylic Alcohols:</strong> -OH attached to an sp³ carbon bonded to a C=C double bond, e.g., CH₂=CH–CH₂–OH.</li>
+      <li><strong>Benzylic Alcohols:</strong> -OH attached to an sp³ carbon bonded to an aromatic ring, e.g., C₆H₅–CH₂–OH.</li>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">11.2.3 Classification of Ethers</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Symmetrical Ethers (Simple Ethers):</strong> Same alkyl/aryl groups, e.g., CH₃–O–CH₃, C₆H₅–O–C₆H₅.</li>
+      <li><strong>Unsymmetrical Ethers (Mixed Ethers):</strong> Different alkyl/aryl groups, e.g., CH₃–O–C₂H₅, C₆H₅–O–CH₃.</li>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">Use Your Brain Power</h3>
+    <p>Classify the following alcohols as 1°, 2°, 3°, allylic, or benzylic:</p>
+    <ul class="list-disc pl-6 mb-4">
+      <li>H₂C=CH–CH₂–OH: <strong>Primary, Allylic</strong></li>
+      <li>H₂C=CH–CH(OH)–CH₃: <strong>Secondary, Allylic</strong></li>
+      <li>(CH₃)₂C(OH)–CH=CH₂: <strong>Tertiary, Allylic</strong></li>
+      <li>C₆H₅–CH₂OH: <strong>Primary, Benzylic</strong></li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <div class="watermark">Ritesh_Das_Notes</div>
+    <h2 class="text-2xl font-semibold mb-4">11.3 Nomenclature</h2>
+    <h3 class="text-xl font-semibold mb-2">11.3.1 Alcohols</h3>
+    <p>Three systems of nomenclature for monohydric alcohols:</p>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Common/Trivial Names:</strong> Named as alkyl alcohol, e.g., methyl alcohol for CH₃OH.</li>
+      <li><strong>Carbinol System:</strong> Alcohols are derivatives of methyl alcohol (carbinol), e.g., CH₃–CH(OH)–CH₃ is methyl carbinol.</li>
+      <li><strong>IUPAC System:</strong> Named as alkanols, replacing the 'e' in alkane with 'ol', e.g., CH₃OH is methanol. For polyhydric alcohols, retain 'e' and add 'diol', 'triol', etc., e.g., ethane-1,2-diol.</li>
+    </ul>
+    <div class="highlight">
+      <p><strong>Examples of Cyclic Alcohols:</strong></p>
+      <ul class="list-disc pl-6">
+        <li>2-Ethylcyclopentanol: Cyclopentane with -OH on C-1 and ethyl on C-2.</li>
+        <li>Cyclobutanol: Cyclobutane with -OH on C-1.</li>
+      </ul>
+    </div>
+    <h3 class="text-xl font-semibold mb-2">Table 11.1: Common and IUPAC Names of Alcohols</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Structural Formula</th>
+          <th>Common/Trivial Name</th>
+          <th>IUPAC Name</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>H₃C–OH</td><td>Methyl alcohol</td><td>Methanol</td></tr>
+        <tr><td>H₃C–CH₂–OH</td><td>Ethyl alcohol</td><td>Ethanol</td></tr>
+        <tr><td>H₃C–CH₂–CH₂–OH</td><td>n-Propyl alcohol</td><td>Propan-1-ol</td></tr>
+        <tr><td>H₃C–CH(OH)–CH₃</td><td>sec-Butyl alcohol</td><td>Butan-2-ol</td></tr>
+        <tr><td>H₃C–CH(CH₃)–CH₂–OH</td><td>Isobutyl alcohol</td><td>2-Methylpropan-1-ol</td></tr>
+        <tr><td>H₃C–C(CH₃)₂–OH</td><td>tert-Butyl alcohol</td><td>2-Methylpropan-2-ol</td></tr>
+        <tr><td>HO–CH₂–CH₂–OH</td><td>Ethylene glycol</td><td>Ethane-1,2-diol</td></tr>
+        <tr><td>HO–CH₂–CH(OH)–CH₂OH</td><td>Propylene glycerol</td><td>Propane-1,2,3-triol</td></tr>
+        <tr><td>H₃C–CH=CH–CH₂OH</td><td>Crotonyl alcohol</td><td>But-2-en-1-ol</td></tr>
+      </tbody>
+    </table>
+    <h3 class="text-xl font-semibold mb-2">Use Your Brain Power</h3>
+    <p>Name t-butyl alcohol using the carbinol system.</p>
+    <p><strong>Answer:</strong> Trimethylcarbinol (H₃C–C(CH₃)₂–OH).</p>
+    <h3 class="text-xl font-semibold mb-2">11.3.2 Nomenclature of Phenols</h3>
+    <p>Phenol is named benzenol in IUPAC, but the common name phenol is accepted. Substituted phenols use ortho, meta, para (common) or locants 2-, 3-, 4- (IUPAC).</p>
+    <h3 class="text-xl font-semibold mb-2">Table 11.2: Common and IUPAC Names of Phenols</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Structural Formula</th>
+          <th>Common Name</th>
+          <th>IUPAC Name</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>C₆H₅OH</td><td>Phenol</td><td>Benzenol/Phenol</td></tr>
+        <tr><td>2-CH₃–C₆H₅OH</td><td>o-Cresol</td><td>2-Methylphenol</td></tr>
+        <tr><td>4-NO₂–C₆H₅OH</td><td>p-Nitrophenol</td><td>4-Nitrophenol</td></tr>
+        <tr><td>1,2-(OH)₂–C₆H₄</td><td>Catechol</td><td>Benzene-1,2-diol</td></tr>
+        <tr><td>1,3-(OH)₂–C₆H₄</td><td>Resorcinol</td><td>Benzene-1,3-diol</td></tr>
+        <tr><td>1,4-(OH)₂–C₆H₄</td><td>Hydroquinone/Quinol</td><td>Benzene-1,4-diol</td></tr>
+        <tr><td>1,3,5-(OH)₃–C₆H₃</td><td>Phloroglucinol</td><td>Benzene-1,3,5-triol</td></tr>
+        <tr><td>1,2,3-(OH)₃–C₆H₃</td><td>Pyrogallol</td><td>Benzene-1,2,3-triol</td></tr>
+      </tbody>
+    </table>
+    <h3 class="text-xl font-semibold mb-2">11.3.3 Nomenclature of Ethers</h3>
+    <p>Common names list alkyl groups alphabetically followed by "ether." IUPAC names use alkoxyalkanes, with the larger alkyl group as the parent alkane.</p>
+    <h3 class="text-xl font-semibold mb-2">Table 11.3: Common and IUPAC Names of Ethers</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Structural Formula</th>
+          <th>Common Name</th>
+          <th>IUPAC Name</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>H₃C–O–CH₃</td><td>Dimethyl ether</td><td>Methoxymethane</td></tr>
+        <tr><td>H₃C–O–CH₂CH₃</td><td>Ethyl methyl ether</td><td>Methoxyethane</td></tr>
+        <tr><td>H₃C–O–CH₂CH₂CH₃</td><td>Methyl n-propyl ether</td><td>1-Methoxypropane</td></tr>
+        <tr><td>C₆H₅–O–CH₃</td><td>Methyl phenyl ether (Anisole)</td><td>Methoxybenzene</td></tr>
+        <tr><td>C₆H₅–O–CH₂CH₂CH₃</td><td>Phenyl n-propyl ether</td><td>1-Propoxybenzene</td></tr>
+        <tr><td>2-(CH₃O)–1,1-(CH₃)₂–cyclobutane</td><td>-</td><td>2-Methoxy-1,1-dimethylcyclobutane</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="section">
+    <div class="watermark">Ritesh_Das_Notes</div>
+    <h2 class="text-2xl font-semibold mb-4">11.4 Alcohols and Phenols</h2>
+    <h3 class="text-xl font-semibold mb-2">11.4.1 Preparation of Alcohols</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>From Alkyl Halides:</strong> Hydrolysis with aqueous alkali or moist silver oxide (see Chapter 10, section 10.6.2).</li>
+      <li><strong>Acid-Catalyzed Hydration of Alkenes:</strong> Follows Markovnikov’s rule.</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>Alkene + H₂SO₄ → Alkyl hydrogen sulfate</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>Hydrolysis → Alcohol</span>
+        </p>
+      </div>
+      <li><strong>Hydroboration-Oxidation of Alkenes:</strong> Anti-Markovnikov hydration.</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>Alkene + B₂H₆ (THF)</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>R₃B</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H₂O₂, OH⁻ → Alcohol</span>
+        </p>
+      </div>
+      <li><strong>Reduction of Carbonyl Compounds:</strong></li>
+      <ul class="list-circle pl-6">
+        <li><strong>Aldehydes:</strong> H₂/Ni or LiAlH₄ → Primary alcohols.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>R–CHO</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>H₂/Ni or LiAlH₄, H₃O⁺ → R–CH₂OH (1° alcohol)</span>
+          </p>
+        </div>
+        <li><strong>Ketones:</strong> H₂/Ni or LiAlH₄ → Secondary alcohols.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>R–CO–R'</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>H₂/Ni or LiAlH₄, H₃O⁺ → R–CH(OH)–R' (2° alcohol)</span>
+          </p>
+        </div>
+        <li><strong>Carboxylic Acids:</strong> LiAlH₄ → Primary alcohols.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>R–COOH</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>LiAlH₄, H₃O⁺ → R–CH₂OH</span>
+          </p>
+          <p>Commercial method: Carboxylic acid → Ester → Catalytic hydrogenation → Primary alcohol.</p>
+          <p class="reaction">
+            <span>R–COOH + R'OH</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>H⁺ → R–COOR' + H₂O</span>
+          </p>
+          <p class="reaction">
+            <span>R–COOR' + 2H₂</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>Ni/Pd, Δ → R–CH₂OH + R'OH</span>
+          </p>
+        </div>
+      </ul>
+      <li><strong>Grignard Reagent with Aldehydes/Ketones:</strong></li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>R–MgX + C=O</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>Adduct</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H₃O⁺ → Alcohol</span>
+        </p>
+        <p><strong>Table 11.4: Preparation of Alcohols by Grignard Reagent</strong></p>
+        <table>
+          <thead>
+            <tr>
+              <th>Aldehyde/Ketone</th>
+              <th>Grignard Reagent</th>
+              <th>Final Product</th>
+              <th>Type of Alcohol</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>H–CHO (formaldehyde)</td><td>R–MgX</td><td>R–CH₂OH</td><td>1°</td></tr>
+            <tr><td>R'–CHO (aldehyde)</td><td>R–MgX</td><td>R–CH(OH)–R'</td><td>2°</td></tr>
+            <tr><td>R'–CO–R'' (ketone)</td><td>R–MgX</td><td>R–C(OH)(R')(R'')</td><td>3°</td></tr>
+          </tbody>
+        </table>
+        <p><strong>Epoxide Reaction:</strong></p>
+        <p class="reaction">
+          <span>H₂C–CH₂(O) + R–MgX</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>dry ether → [R–CH₂–CH₂–OMgX]</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H₃O⁺ → R–CH₂CH₂–OH + Mg(OH)X</span>
+        </p>
+      </div>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">Use Your Brain Power</h3>
+    <p>Predict the major product of the following reactions:</p>
+    <ul class="list-disc pl-6 mb-4">
+      <li>
+        <p class="reaction">
+          <span>CH₃–CH=CH₂</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>(i) B₂H₆, THF; (ii) H₂O₂, OH⁻ → CH₃–CH₂–CH₂OH (Propan-1-ol)</span>
+        </p>
+      </li>
+      <li>
+        <p class="reaction">
+          <span>CH₃–CH=CH₂</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>(i) conc. H₂SO₄; (ii) H₂O → CH₃–CH(OH)–CH₃ (Propan-2-ol)</span>
+        </p>
+      </li>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">Problem 11.1</h3>
+    <p>Draw structures of the following compounds:</p>
+    <ol class="list-decimal pl-6 mb-4">
+      <li>2,5-Diethylphenol: C₆H₃(OH)(C₂H₅)₂ (1-OH, 2,5-diethyl)</li>
+      <li>Prop-2-en-1-ol: H₂C=CH–CH₂OH</li>
+      <li>2-Methoxypropane: CH₃–CH(OCH₃)–CH₃</li>
+      <li>Phenylmethanol: C₆H₅–CH₂OH</li>
+    </ol>
+    <h3 class="text-xl font-semibold mb-2">Try This</h3>
+    <p>Write IUPAC names of the following compounds:</p>
+    <ol class="list-decimal pl-6 mb-4">
+      <li>CH₃–CH₂–CH₂–OH: Propan-1-ol</li>
+      <li>CH₃–CH(OCH₂CH₃)–CH₂CH₃: 2-Ethoxybutane</li>
+      <li>1,2-(OH)₂–C₆H₄: Benzene-1,2-diol</li>
+      <li>(CH₃)₂C(OH)–CH₂CH₃: 2-Methylbutan-2-ol</li>
+    </ol>
+  </div>
+
+  <div class="section">
+    <div class="watermark">Ritesh_Das_Notes</div>
+    <h2 class="text-2xl font-semibold mb-4">11.4.2 Preparation of Phenols</h2>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>From Chlorobenzene (Dow Process):</strong></li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>C₆H₅Cl</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>NaOH, 623 K, 300 atm → C₆H₅ONa</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H₃O⁺ → C₆H₅OH (Phenol)</span>
+        </p>
+      </div>
+      <li><strong>From Cumene:</strong></li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>C₆H₅–CH(CH₃)₂</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>O₂, Co-naphthenate, 423 K → C₆H₅–C(CH₃)₂OOH</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>dil. HCl, Δ → C₆H₅OH + (CH₃)₂C=O</span>
+        </p>
+      </div>
+      <li><strong>From Benzene Sulfonic Acid:</strong></li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>C₆H₅SO₃H</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>NaOH → C₆H₅SO₃Na</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>NaOH, 573 K → C₆H₅ONa</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>dil. HCl → C₆H₅OH</span>
+        </p>
+      </div>
+      <li><strong>From Aniline:</strong></li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>C₆H₅NH₂</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>NaNO₂, HCl, 273 K → C₆H₅N₂Cl</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H₂O, Δ → C₆H₅OH + N₂ + HCl</span>
+        </p>
+      </div>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">11.4.3 Physical Properties of Alcohols and Phenols</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Nature of Intermolecular Forces:</strong> Alcohols and phenols are polar due to -OH groups, forming strong intermolecular hydrogen bonds.</li>
+      <div class="highlight">
+        <p><strong>Hydrogen Bonding:</strong></p>
+        <p>R–OH⋯H–O–R (Alcohol), Ar–OH⋯H–O–Ar (Phenol)</p>
+      </div>
+      <li><strong>Physical State:</strong> Lower alcohols are colorless, toxic liquids with a characteristic alcoholic odor. Phenol is a colorless, toxic, low-melting solid with a carbolic/phenolic odor.</li>
+      <li><strong>Boiling Points:</strong> Increase with molecular mass (see Table 11.5).</li>
+      <li><strong>Solubility:</strong> Phenols and lower alcohols (up to C3) are soluble in water due to hydrogen bonding with water.</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>R–OH⋯H₂O, Ar–OH⋯H₂O</span>
+        </p>
+      </div>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">Table 11.5: M.P., B.P., and Solubilities</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Formula</th>
+          <th>M.P. (°C)</th>
+          <th>B.P. (°C)</th>
+          <th>Solubility (g/100g H₂O)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td>Methyl alcohol</td><td>H₃C–OH</td><td>-97</td><td>65</td><td>0.793</td></tr>
+        <tr><td>Ethyl alcohol</td><td>H₃C–CH₂–OH</td><td>-115</td><td>78</td><td>0.789</td></tr>
+        <tr><td>n-Propyl alcohol</td><td>H₃C–CH₂–CH₂–OH</td><td>-126</td><td>97</td><td>0.804</td></tr>
+        <tr><td>Isopropyl alcohol</td><td>H₃C–CH(OH)–CH₃</td><td>-86</td><td>83</td><td>0.789</td></tr>
+        <tr><td>n-Butyl alcohol</td><td>H₃C–CH₂–CH₂–CH₂–OH</td><td>-90</td><td>118</td><td>0.810</td></tr>
+        <tr><td>Isobutyl alcohol</td><td>H₃C–CH(CH₃)–CH₂–OH</td><td>-108</td><td>108</td><td>0.802</td></tr>
+        <tr><td>sec-Butyl alcohol</td><td>H₃C–CH₂–CH(OH)–CH₃</td><td>-114</td><td>99.5</td><td>0.806</td></tr>
+        <tr><td>tert-Butyl alcohol</td><td>H₃C–C(CH₃)₂–OH</td><td>25.5</td><td>83</td><td>0.789</td></tr>
+        <tr><td>Phenol</td><td>C₆H₅OH</td><td>41</td><td>182</td><td>9.3</td></tr>
+        <tr><td>p-Cresol</td><td>4-CH₃–C₆H₅OH</td><td>35</td><td>202</td><td>2.3</td></tr>
+        <tr><td>o-Nitrophenol</td><td>2-NO₂–C₆H₅OH</td><td>45</td><td>217</td><td>0.2</td></tr>
+        <tr><td>p-Nitrophenol</td><td>4-NO₂–C₆H₅OH</td><td>114</td><td>-</td><td>1.7</td></tr>
+      </tbody>
+    </table>
+    <h3 class="text-xl font-semibold mb-2">Problem 11.3</h3>
+    <p>The boiling points of n-butyl alcohol, isobutyl alcohol, sec-butyl alcohol, and tert-butyl alcohol are 118°C, 108°C, 99.5°C, and 83°C, respectively. Explain.</p>
+    <p><strong>Solution:</strong> As branching increases, intermolecular van der Waals forces weaken, decreasing the boiling point. n-Butyl alcohol (primary, least branched) has the highest boiling point (118°C), while tert-butyl alcohol (tertiary, most branched) has the lowest (83°C). Isobutyl alcohol (primary) has a higher boiling point than sec-butyl alcohol (secondary) due to less branching.</p>
+  </div>
+
+  <div class="section">
+    <div class="watermark">Ritesh_Das_Notes</div>
+    <h2 class="text-2xl font-semibold mb-4">11.4.4 Chemical Properties of Alcohols and Phenols</h2>
+    <h3 class="text-xl font-semibold mb-2">a. Laboratory Tests</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Litmus Test:</strong> Alcohols are neutral (no color change). Phenols turn blue litmus red (acidic).</li>
+      <li><strong>Reaction with Bases:</strong></li>
+      <ul class="list-circle pl-6">
+        <li><strong>Phenols:</strong> React with NaOH to form sodium phenoxide, but not with NaHCO₃.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>Ar–OH + NaOH</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>Ar–ONa + H₂O</span>
+          </p>
+          <p class="reaction">
+            <span>Ar–ONa + HCl</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>Ar–OH↓ + NaCl</span>
+          </p>
+        </div>
+        <li><strong>Alcohols:</strong> Neutral in aqueous solution, but react with active metals (Na, K) to form alkoxides and H₂.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>2R–OH + 2Na</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>2R–ONa + H₂↑</span>
+          </p>
+        </div>
+      </ul>
+      <li><strong>Characteristic Test for Phenols:</strong> Neutral FeCl₃ → Deep purple/violet/green color (ferric phenoxide).</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>3Ar–OH + FeCl₃</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>(Ar–O)₃Fe + 3HCl</span>
+          </p>
+        </div>
+      <li><strong>Lucas Test:</strong> Distinguishes 1°, 2°, 3° alcohols using Lucas reagent (conc. HCl + ZnCl₂).</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>R–OH</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>HCl, ZnCl₂ → R–Cl</span>
+        </p>
+        <p>3°: Instant turbidity; 2°: Slow turbidity; 1°: Turbidity on heating.</p>
+      </div>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">b. Reactions Due to Breaking of O–H Bond</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>Acidic Character:</strong></li>
+      <ul class="list-circle pl-6">
+        <li><strong>Alcohols:</strong> Neutral, weak ionization due to +I effect destabilizing alkoxide ion.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>R–OH + H₂O</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <line x1="15" y1="10" x2="10" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="10,5 15,10 10,15" fill="black" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>R–O⁻ + H₃O⁺</span>
+          </p>
+        </div>
+        <li><strong>Phenols:</strong> Weakly acidic due to resonance stabilization of phenoxide ion.</li>
+        <div class="highlight">
+          <p class="reaction">
+            <span>C₆H₅OH + H₂O</span>
+            <svg width="20" height="20" viewBox="0 0 20 20">
+              <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+              <line x1="15" y1="10" x2="10" y2="10" stroke="black" stroke-width="2" />
+              <polygon points="10,5 15,10 10,15" fill="black" />
+              <polygon points="15,5 20,10 15,15" fill="black" />
+            </svg>
+            <span>C₆H₅O⁻ + H₃O⁺</span>
+          </p>
+          <p><strong>Resonance Structures of Phenoxide Ion:</strong> Five structures (I–V) stabilize the negative charge.</p>
+        </div>
+      </ul>
+      <li><strong>Esterification:</strong> Alcohols and phenols form esters with carboxylic acids, acid halides, or anhydrides.</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>R–OH + HOOC–R'</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H⁺ → R–OOC–R' + H₂O</span>
+        </p>
+        <p class="reaction">
+          <span>Ar–OH + HOOC–R'</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H⁺ → Ar–OOC–R' + H₂O</span>
+        </p>
+        <p class="reaction">
+          <span>R–OH + (R'CO)₂O</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H⁺ → R–OOC–R' + R'COOH</span>
+        </p>
+        <p class="reaction">
+          <span>R–OH + R'COCl</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>pyridine → R–OOC–R' + HCl</span>
+        </p>
+        <p><strong>Acetyl Derivatives:</strong> Acetylation with CH₃CO– forms acetate esters, e.g., aspirin from salicylic acid.</p>
+        <p class="reaction">
+          <span>C₆H₅(OH)COOH + (CH₃CO)₂O</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H⁺ → C₆H₅(OCOCH₃)COOH + CH₃COOH</span>
+        </p>
+      </div>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">c. Reactions Due to Breaking of C–O Bond in Alcohols</h3>
+    <ul class="list-disc pl-6 mb-4">
+      <li><strong>With Hydrogen Halides:</strong> R–OH + HX → R–X. Order of reactivity: HI > HBr > HCl. HCl requires ZnCl₂.</li>
+      <li><strong>With Phosphorus Halides:</strong> R–OH + PCl₅ or PX₃ → R–X.</li>
+      <li><strong>Dehydration to Alkenes:</strong> Conc. H₂SO₄, H₃PO₄, or Al₂O₃ → Alkene + H₂O (Saytzeff rule).</li>
+      <div class="highlight">
+        <p><strong>Mechanism of Dehydration:</strong></p>
+        <ol class="list-decimal pl-6">
+          <li class="mechanism-step">Formation of protonated alcohol: R–OH₂⁺</li>
+          <li class="mechanism-step">Slow dissociation to carbocation</li>
+          <li class="mechanism-step">Fast removal of H⁺ to form alkene</li>
+        </ol>
+        <p class="reaction">
+          <span>–C(OH)–C–</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>H⁺ → –C(OH₂⁺)–C–</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>–C⁺–C– + H₂O</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>–C=C– + H⁺</span>
+        </p>
+      </div>
+      <li><strong>Oxidation:</strong> Primary alcohols → Aldehydes with PCC.</li>
+      <div class="highlight">
+        <p class="reaction">
+          <span>R–CH₂OH</span>
+          <svg width="20" height="20" viewBox="0 0 20 20">
+            <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+            <polygon points="15,5 20,10 15,15" fill="black" />
+          </svg>
+          <span>PCC → R–CHO</span>
+        </p>
+      </div>
+    </ul>
+    <h3 class="text-xl font-semibold mb-2">Problem 11.4</h3>
+    <p>The solubility of o-nitrophenol and p-nitrophenol is 0.2 g and 1.7 g/100 g of H₂O, respectively. Explain.</p>
+    <p><strong>Solution:</strong> p-Nitrophenol forms strong intermolecular hydrogen bonds with water, enhancing solubility. o-Nitrophenol has intramolecular hydrogen bonding, reducing intermolecular attraction with water, thus lower solubility.</p>
+    <h3 class="text-xl font-semibold mb-2">Problem 11.5</h3>
+    <p>Arrange the following in decreasing order of acid strength: (i) CH₃CH₂OH, (ii) (CH₃)₃C–OH, (iii) C₆H₅OH, (iv) p-NO₂–C₆H₅OH.</p>
+    <p><strong>Solution:</strong> Phenols (iii, iv) are more acidic than alcohols (i, ii) due to resonance stabilization of phenoxide ions. p-Nitrophenol (iv) has six resonance structures, including one with negative charge on oxygen, making it more acidic than phenol (iii). Alcohols: (ii) is less acidic than (i) due to greater +I effect from three alkyl groups. Order: (iv) > (iii) > (i) > (ii).</p>
+    <h3 class="text-xl font-semibold mb-2">Problem 11.6</h3>
+    <p>Write the reaction showing major and minor products formed on heating butan-2-ol with concentrated sulfuric acid.</p>
+    <div class="highlight">
+      <p class="reaction">
+        <span>CH₃–CH(OH)–CH₂–CH₃</span>
+        <svg width="20" height="20" viewBox="0 0 20 20">
+          <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+          <polygon points="15,5 20,10 15,15" fill="black" />
+        </svg>
+        <span>conc. H₂SO₄, Δ → CH₃–CH=CH–CH₃ (But-2-ene, major) + CH₂=CH–CH₂–CH₃ (But-1-ene, minor) + H₂O</span>
+      </p>
+    </div>
+    <h3 class="text-xl font-semibold mb-2">Problem 11.7</h3>
+    <p>Write and explain reactions to convert propan-1-ol into propan-2-ol.</p>
+    <p><strong>Solution:</strong> Step 1: Dehydration of propan-1-ol to propene. Step 2: Markovnikov hydration of propene to propan-2-ol.</p>
+    <div class="highlight">
+      <p class="reaction">
+        <span>CH₃–CH₂–CH₂OH</span>
+        <svg width="20" height="20" viewBox="0 0 20 20">
+          <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+          <polygon points="15,5 20,10 15,15" fill="black" />
+        </svg>
+        <span>conc. H₂SO₄, Δ → CH₃–CH=CH₂ + H₂O</span>
+      </p>
+      <p class="reaction">
+        <span>CH₃–CH=CH₂</span>
+        <svg width="20" height="20" viewBox="0 0 20 20">
+          <line x1="0" y1="10" x2="15" y2="10" stroke="black" stroke-width="2" />
+          <polygon points="15,5 20,10 15,15" fill="black" />
+        </svg>
+        <span>(i) conc. H₂SO₄; (ii) H₂O → CH₃–CH(OH)–CH₃</span>
+      </p>
+    </div>
+  </div>
+</body>
+</html>
+
+
